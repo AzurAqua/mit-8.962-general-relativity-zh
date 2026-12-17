@@ -1,0 +1,17 @@
+# Original downloaded PDFs & intermediate caches
+raw/
+cache/
+sources/
+
+# Generated PDFs (published via GitHub Releases instead of git history)
+zh/pdf/
+*.pdf
+
+# Local third-party dependencies
+tools/pylib/
+tools/katex/node_modules/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
